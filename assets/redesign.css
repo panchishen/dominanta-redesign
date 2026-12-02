@@ -1,0 +1,49 @@
+:root {
+  --bg: #edf2f1;
+  --ink: #203535;
+  --muted: #506363;
+  --soft: #526866;
+  --line: #d7e3e1;
+}
+h1, h2 { font-weight: 400; letter-spacing: -.035em; }
+h3, .problem-grid strong, .arts3 b, .faq summary, nav a { font-weight: 500; }
+header .bar { background: white; }
+header .wordmark { flex: 0 1 auto; }
+header .wordmark img { width: clamp(150px, 16vw, 260px); height: auto; }
+.hero .main { background: linear-gradient(140deg, #fff 50%, #ecf8f4); }
+.hero h1 { max-width: 13em; }
+.hero h1 em, .hero .next b, .hero .next .ic { color: #007779; }
+.hero p.lead, .hero .agree, .hero .agree a { color: var(--muted); }
+.hero .agree a:hover { color: #006669; }
+.hero .next { background: #e2f2ef; color: var(--ink); }
+.quick { background: white; border: 1px solid #becfcb; }
+.quick input { color: var(--ink); }
+.quick input::placeholder { color: #566a68; }
+.quick input + input { border-color: var(--line); }
+.welcome { background-color: #dfefeb; }
+.welcome-toggle {
+  position: absolute; right: 16px; bottom: 16px; width: 44px; height: 44px;
+  display: grid; place-items: center; border: 0; border-radius: 50%;
+  color: var(--ink); background: white; cursor: pointer;
+}
+.serv .card.dark, .contact .info, .clinic-about-copy { background: white; color: var(--ink); }
+.serv .card.dark { --service-icon-surface: white; --service-icon-accent: #007c80; }
+.serv .dark p, .contact dd, .contact dt, .clinic-about-copy p { color: var(--muted); }
+.serv .card:hover { box-shadow: inset 0 0 0 2px #8acbc0; }
+.serv .card.all { background: #c9ede4; color: #075957; }
+.digital-story { background: #e0efea; color: var(--ink); }
+.digital-story h2 { max-width: 19ch; text-wrap: balance; }
+.digital-story > p { color: var(--ink); font-size: clamp(17px, 1.35vw, 23px); margin: 20px 0 0; max-width: 56ch; }
+.digital-story .signature { margin-top: 32px; font-size: 17px; font-weight: 500; }
+.signature span { display: block; color: var(--muted); font-size: 14px; }
+.contact .tel { font-size: clamp(24px, 8cqw, 56px); color: #007779; }
+.contact .mono { color: var(--soft); }
+@media (min-width: 981px) and (max-width: 1280px) {
+  header .bar { gap: 12px; }
+  nav a { padding-inline: 8px; }
+  .quick { flex-wrap: wrap; }
+  .quick .btn { flex: 1 1 100%; margin: 4px 0 0; }
+}
+@media (max-width: 980px) {
+  .hero .welcome { aspect-ratio: 16 / 9; min-height: 0; }
+}
