@@ -1,12 +1,19 @@
 :root {
+  --text-caption: .875rem;
+  --text-body: 1rem;
+  --text-lead: clamp(1.125rem, 1rem + .35vw, 1.375rem);
+  --text-title: clamp(1.25rem, 1rem + .65vw, 1.625rem);
+  --text-section: clamp(2rem, 1.4rem + 2.2vw, 3.5rem);
+  --text-hero: clamp(2.5rem, 1.6rem + 3vw, 4.75rem);
+  --text-metric: clamp(1.5rem, 5.8cqi, 2.75rem);
   --bg: #edf2f1;
   --ink: #203535;
   --muted: #506363;
   --soft: #526866;
   --line: #d7e3e1;
 }
-h1, h2 { font-weight: 400; letter-spacing: -.035em; }
-h3, .problem-grid strong, .arts3 b, .faq summary, nav a { font-weight: 500; }
+h1, h2 { font-weight: 500; letter-spacing: -.035em; }
+h3, .problem-grid strong, .arts3 b, .faq summary { font-weight: 500; }
 header .bar { background: white; }
 header .wordmark { flex: 0 1 auto; }
 header .wordmark img { width: clamp(150px, 16vw, 260px); height: auto; }
@@ -33,10 +40,10 @@ header .wordmark img { width: clamp(150px, 16vw, 260px); height: auto; }
 .serv .card.all { background: #c9ede4; color: #075957; }
 .digital-story { background: #e0efea; color: var(--ink); }
 .digital-story h2 { max-width: 19ch; text-wrap: balance; }
-.digital-story > p { color: var(--ink); font-size: clamp(17px, 1.35vw, 23px); margin: 20px 0 0; max-width: 56ch; }
-.digital-story .signature { margin-top: 32px; font-size: 17px; font-weight: 500; }
-.signature span { display: block; color: var(--muted); font-size: 14px; }
-.contact .tel { font-size: clamp(24px, 8cqw, 56px); color: #007779; }
+.digital-story > p { color: var(--ink); font-size: var(--text-lead); margin: 20px 0 0; max-width: 56ch; }
+.digital-story .signature { margin-top: 32px; font-size: var(--text-body); font-weight: 500; }
+.signature span { display: block; color: var(--muted); font-size: var(--text-caption); }
+.contact .tel { font-size: var(--text-metric); color: #007779; }
 .contact .mono { color: var(--soft); }
 @media (min-width: 981px) and (max-width: 1280px) {
   header .bar { gap: 12px; }
@@ -47,3 +54,10 @@ header .wordmark img { width: clamp(150px, 16vw, 260px); height: auto; }
 @media (max-width: 980px) {
   .hero .welcome { aspect-ratio: 16 / 9; min-height: 0; }
 }
+
+b, strong { font-weight: 500; }
+body { font-synthesis: none; }
+:where(button, input, select, textarea) { font: inherit; }
+.hero .agree strong, form.card .agree strong, .signature span { font-weight: 400; }
+.credit-note { font-size: var(--text-caption); }
+.facts { container-type: inline-size; }
